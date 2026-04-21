@@ -6,8 +6,8 @@
 
 # Guide to the basics of this framework:
 
-1. ### <a href=https://github.com/GolemBebrov/nevu-ui/wiki/Style>Quick Start❌</a>
-1. ### <a href=https://github.com/GolemBebrov/nevu-ui/wiki/Style>Style✅</a>
-1. ### <a href=https://github.com/GolemBebrov/nevu-ui/wiki/Style>Widget❌</a>
-1. ### <a href=https://github.com/GolemBebrov/nevu-ui/wiki/Style>Animations❌</a>
-1. ### <a href=https://github.com/GolemBebrov/nevu-ui/wiki/Style>Window❌</a>
+1. ### <a href=https://github.com/GolemBebrov/nevu-ui/wiki/Style>Quick Start ❌</a>
+1. ### <a href=https://github.com/GolemBebrov/nevu-ui/wiki/Style>Style ✅</a>
+1. ### <a href=https://github.com/GolemBebrov/nevu-ui/wiki/Widgets>Widgets ✔️</a>
+1. ### <a href=https://github.com/GolemBebrov/nevu-ui/wiki/Style>Animations ❌</a>
+1. ### <a href=https://github.com/GolemBebrov/nevu-ui/wiki/Style>Window ❌</a>
